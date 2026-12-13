@@ -1,0 +1,4 @@
+&DOS
+  prefix = 'ba3bibr3', outdir = './tmp', fildos = 'dos.dat'
+  degauss = 0.005, DeltaE = 0.01
+/
