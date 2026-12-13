@@ -7,7 +7,7 @@
 &SYSTEM
   ibrav = 1, celldm(1) = 12.887932
   nat = 7, ntyp = 3
-  ecutwfc = 80, ecutrho = 280
+  ecutwfc = 80, ecutrho = 320
   
   
 /
