@@ -1,0 +1,7 @@
+&INPUTPP
+  prefix = 'ba3bibr3', outdir = './tmp', calculation = 'eps'
+/
+&ENERGY_GRID
+  smeartype = 'gauss', intersmear = 0.10, intrasmear = 0.0
+  wmin = 0.0, wmax = 12.0, nw = 1200, shift = 0.0
+/
