@@ -1,0 +1,6 @@
+phonon M
+&INPUTPH
+  prefix = 'ba3bibr3', outdir = './tmp', fildyn = 'dyn.M'
+  tr2_ph = 1.0d-16, epsil = .false.
+/
+0.5 0.5 0.0

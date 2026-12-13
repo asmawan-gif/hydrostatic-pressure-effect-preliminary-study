@@ -1,0 +1,6 @@
+phonon G
+&INPUTPH
+  prefix = 'ba3bibr3', outdir = './tmp', fildyn = 'dyn.G'
+  tr2_ph = 1.0d-16, epsil = .true.
+/
+0.0 0.0 0.0
