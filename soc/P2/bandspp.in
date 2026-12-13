@@ -1,0 +1,3 @@
+&BANDS
+  prefix = 'ba3bibr3', outdir = './tmp', filband = 'bands.dat', lsym = .false.
+/
