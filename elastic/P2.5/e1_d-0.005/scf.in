@@ -1,0 +1,31 @@
+&CONTROL
+  calculation = 'scf'
+  prefix = 'ba3bibr3', outdir = './tmp', pseudo_dir = '/home/cpx3/QE/pseudo-dojo/nc'
+  tstress = .true., tprnfor = .true.
+/
+&SYSTEM
+  ibrav = 0, celldm(1) = 12.573635
+  nat = 7, ntyp = 3
+  ecutwfc = 80, ecutrho = 320
+/
+&ELECTRONS
+  conv_thr = 1.0d-10, mixing_beta = 0.5
+/
+CELL_PARAMETERS alat
+  0.995 0.0 0.0
+  0.0 1.0 0.0
+  0.0 0.0 1.0
+ATOMIC_SPECIES
+  Ba  137.327  Ba-SR.upf
+  Bi  208.980  Bi-SR.upf
+  Br   79.904  Br-SR.upf
+ATOMIC_POSITIONS crystal
+  Bi  0.0  0.0  0.0
+  Ba  0.5  0.0  0.0
+  Ba  0.0  0.5  0.0
+  Ba  0.0  0.0  0.5
+  Br  0.0  0.5  0.5
+  Br  0.5  0.0  0.5
+  Br  0.5  0.5  0.0
+K_POINTS automatic
+  8 8 8 0 0 0
